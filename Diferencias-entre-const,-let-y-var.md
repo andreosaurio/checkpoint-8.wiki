@@ -56,10 +56,16 @@ console.log(area);
 * **Riesgo de errores**: Permite la reasignación accidental de valores.
 * **No recomendado**: En la mayoría de los casos `let` y `const` son opciones más seguras y modernas.
 
-### ¿Qué es el hoisting?
+
+<img src="https://github.com/andreosaurio/checkpoint-8/blob/main/images/var-let-const.png" width="700">
+
+## ¿Qué es el hoisting?
 El hoisting es un comportamiento particular de JavaScript que permite acceder a variables antes de que sean declaradas. Esto ocurre con las variables declaradas con `var` y `const`, pero no con las variables `let`.
 El hoisting puede causar confusión en el código si no se entiende correctamente. Es importante recordar que aunque JavaScript "mueve" las declaraciones de variables al principio del ámbito en el que se encuentran, las asignaciones de valores no se mueven. Por lo tanto, aunque puedas acceder a una variable antes de que sea declarada, su valor no estará definido hasta que se le asigne uno. Esto es especialmente importante recordarlo al trabajar con variables `var`, ya que pueden tener un comportamiento imprevisto debido al hoisting.
 
 
-<img src="https://github.com/andreosaurio/checkpoint-8/blob/main/images/var-let-const.png" width="700">
+## Enlaces de interés:
+
+[freeCodeCamp - var, let y const: ¿Cuál es la diferencia?](https://www.freecodecamp.org/espanol/news/var-let-y-const-cual-es-la-diferencia/)  
+[W3Schools - JavaScript Variables](https://www.w3schools.com/js/js_variables.asp)  
 
