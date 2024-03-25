@@ -1,7 +1,14 @@
-** Home **
+**Home**
 
 * [Home](https://github.com/andreosaurio/checkpoint-8/wiki)
 
-** Conceptos **
+**Conceptos**
 
-* [Bucles](https://github.com/andreosaurio/checkpoint-8/wiki/%C2%BFQu%C3%A9-tipo-de-bucles-hay-en-JavaScript%3F)
+* [Tipos de bucles en JavaScript](https://github.com/andreosaurio/checkpoint-8/wiki/Tipos-de-bucles-en-JavaScript)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
+* [Diferencias entre const, let y var](https://github.com/andreosaurio/checkpoint-8/wiki/Diferencias-entre-const,-let-y-var)
