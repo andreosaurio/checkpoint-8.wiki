@@ -1,4 +1,4 @@
-**Ejercicio de documentación para el Checkpoint 8.**
+## Ejercicio de documentación para el Checkpoint 8.
 
 En esta documentación abordaremos los siguientes conceptos:
 
