@@ -61,3 +61,5 @@ El hoisting es un comportamiento particular de JavaScript que permite acceder a 
 El hoisting puede causar confusión en el código si no se entiende correctamente. Es importante recordar que aunque JavaScript "mueve" las declaraciones de variables al principio del ámbito en el que se encuentran, las asignaciones de valores no se mueven. Por lo tanto, aunque puedas acceder a una variable antes de que sea declarada, su valor no estará definido hasta que se le asigne uno. Esto es especialmente importante recordarlo al trabajar con variables `var`, ya que pueden tener un comportamiento imprevisto debido al hoisting.
 
 
+<img src="https://github.com/andreosaurio/checkpoint-8/blob/main/images/var-let-const.png" width="700">
+
