@@ -1,4 +1,4 @@
-# ¿Qué son los bucles?
+# ¿Qué es un bucle?
 
 Un bucle es una estructura de control que permite ejecutar un bloque de código de forma repetida hasta que se cumpla una condición específica. Son muy útiles para automatizar tareas repetitivas y ahorrar tiempo.
 
