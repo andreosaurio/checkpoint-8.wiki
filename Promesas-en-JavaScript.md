@@ -1,6 +1,8 @@
 ## ¿Qué son las promesas?
 Las promesas en JavaScript son un mecanismo que nos permite manejar operaciones asincrónicas de forma más sencilla y eficiente. Permiten realizar operaciones que tomarán tiempo, como solicitudes a servidores web, lectura de archivos, o cualquier tarea que no se ejecute de manera inmediata, de forma que puedan ser manejadas de manera más clara y estructurada.
 
+<img src="https://github.com/andreosaurio/checkpoint-8/blob/main/images/Promise-in-JS-1.png" width="600">
+
 ## ¿Cómo funcionan las promesas?
 Una promesa tiene tres estados:
 * **Pendiente**: Es el estado inicial de la promesa.
