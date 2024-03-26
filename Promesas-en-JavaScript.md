@@ -158,6 +158,6 @@ Crear una promesa que se resuelva después de 2 segundos con el mensaje "Has ini
 4. Imprime el resultado de la promesa (resuelta) en la consola usando `then`.
 
 ## Enlaces de interés:
-[MDN Web Docs - Promise - JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise)
-[W3Schools - JavaScript Promises](https://www.w3schools.com/js/js_promise.asp)
-[MDN Web Docs - Promise.all()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
+[MDN Web Docs - Promise - JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise)  
+[W3Schools - JavaScript Promises](https://www.w3schools.com/js/js_promise.asp)  
+[MDN Web Docs - Promise.all()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)  
