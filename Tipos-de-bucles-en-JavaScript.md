@@ -11,7 +11,7 @@ Los bucles en JavaScript se pueden clasificar en dos categorías principales: bu
 #### 1. `for`: 
 
 El bucle `for` en JavaScript se utiliza para ejecutar un bloque de código un número específico de veces. Es el bucle más utilizado cuando se conoce exactamente cuántas veces se necesita ejecutar el bloque de código.
-
+<img src="https://github.com/andreosaurio/checkpoint-8/blob/main/images/javascript-for-loop.webp" width='400' align='right'>
 ```js
 for (inicialización; condición; actualización) {
   // Bloque de código a ejecutar
@@ -21,7 +21,7 @@ for (inicialización; condición; actualización) {
 * **Condición**: Es la condición que se evalúa antes de cada iteración. Si la condición es verdadera, se ejecuta el bloque de código; si es falsa, el bucle se detiene.
 * **Actualización**: Se utiliza para actualizar o modificar la variable de control del bucle después de cada iteración.
 
-<img src="https://github.com/andreosaurio/checkpoint-8/blob/main/images/javascript-for-loop.webp" width='400'>
+
 
 #### Ejemplo de uso
 ```js
