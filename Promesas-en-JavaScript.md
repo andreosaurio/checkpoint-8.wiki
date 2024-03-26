@@ -92,6 +92,11 @@ Promise.all([promesa1, promesa2])
   console.log(error);
 });
 ```
+1. `Promise.all`: El método `Promise.all` toma un iterable de promesas como entrada (un array en este caso) y devuelve una nueva promesa.
+2. **Resolución de la promesa**: La nueva promesa se resuelve cuando todas las promesas del iterable se resuelven con éxito.
+3. **Recibir los resultados**: El manejador `then` de la nueva promesa recibe un array con los resultados de las promesas originales.
+4. **Acceso a los resultados**: Se puede acceder a los resultados individuales usando su índice en el array. En este caso, `data1` contiene el resultado de `promesa1` y `data2` contiene el resultado de `promesa2`.
+5. **Manejo de errores**: El manejador catch de la nueva promesa se ejecuta si alguna de las promesas del iterable falla.
 
 ### 6. Async y await:
 `async` y `await` son palabras clave que permiten escribir código asincrónico de forma similar al código síncrono.
@@ -113,9 +118,12 @@ getData()
   console.log(error);
 });
 ```
+1. `async` **Function**: La palabra clave `async` se utiliza para declarar una función asíncrona. Esto significa que la función va a realizar operaciones asíncronas y devolverá una promesa que se resolverá con el valor devuelto por la función, o se rechazará con un error si la función arroja una excepción.
+2. `await` **Keyword**: La palabra clave `await` se utiliza dentro de una función `async` para esperar a que una promesa se resuelva antes de continuar con la ejecución del código. Permite pausar la ejecución de la función hasta que la promesa se resuelva, y luego devuelve el valor resuelto de la promesa.
 
 ## Fetch API
 Fetch API es una API moderna de JavaScript que proporciona una forma más simple y flexible de realizar peticiones HTTP asíncronas desde el navegador. Devuelve una promesa que se resuelve cuando la solicitud de red está completa.
+
 ```js
 fetch(url, [options])
   .then(response => response.json()) // Procesar la respuesta
@@ -134,3 +142,20 @@ fetch(url, [options])
 * `.then(response => response.json())`: Este método se ejecuta si la petición se realiza con éxito. Recibe un objeto Response que contiene información sobre la respuesta del servidor. En este caso, se utiliza .json() para convertir el cuerpo de la respuesta a un objeto JSON (asumiendo que el servidor responde con JSON).
 * `.then(data => {...})`: Este método se ejecuta después de procesar la respuesta. Recibe los datos extraídos del cuerpo de la respuesta (en este caso, un objeto JSON).
 * `.catch(error => {...})`: Este método se ejecuta si la petición falla. Recibe un objeto Error que contiene información sobre el error ocurrido.
+
+## Ventajas de usar promesas:
+* **Mejor legibilidad**: El código es más fácil de leer y entender al no tener que usar callbacks anidados, evitando el 'callback hell'.
+* **Manejo de errores más sencillo**: Las promesas permiten manejar los errores de forma más centralizada.
+* **Mayor flexibilidad**: Las promesas se pueden usar con cualquier tipo de operación asincrónica.
+
+## Ejercicio sugerido:
+Crear una promesa que se resuelva después de 2 segundos con el mensaje "Has iniciado sesión en tu cuenta". Para ello:
+1. Define una función que crea una promesa.
+2. Dentro de la función, utiliza `setTimeout` para esperar 2 segundos.
+3. Resuelve la promesa con el mensaje "Has iniciado sesión en tu cuenta".
+4. Imprime el resultado de la promesa (resuelta) en la consola usando `then`.
+
+## Enlaces de interés:
+[MDN Web Docs - Promise - JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+[W3Schools - JavaScript Promises](https://www.w3schools.com/js/js_promise.asp)
+[MDN Web Docs - Promise.all()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
